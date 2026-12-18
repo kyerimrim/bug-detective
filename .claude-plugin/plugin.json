@@ -1,0 +1,11 @@
+{
+  "name": "bug-detective",
+  "version": "1.0.0",
+  "description": "코드 오류의 근본 원인을 분석하고 해결 방법을 제안하는 디버깅 전문가 에이전트. 코드를 직접 수정하지 않고 원인과 해결 방법을 설명합니다.",
+  "author": {
+    "name": "kyerimrim"
+  },
+  "repository": "https://github.com/kyerimrim/bug-detective",
+  "license": "MIT",
+  "keywords": ["debugging", "agent"]
+}
